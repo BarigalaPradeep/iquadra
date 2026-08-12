@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 45" fill="none">
+  <text x="2" y="28" font-family="'Plus Jakarta Sans', sans-serif" font-weight="900" font-size="32" fill="#232F3E" letter-spacing="-1">aws</text>
+  <!-- Orange Smile Curve with arrowhead -->
+  <path d="M 6 36 Q 36 48 66 34" stroke="#FF9900" stroke-width="4.5" stroke-linecap="round" fill="none" />
+  <path d="M 61 30 L 72 34 L 64 41 Z" fill="#FF9900" />
+</svg>

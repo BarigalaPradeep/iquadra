@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 40" fill="none">
+  <!-- 4-Color Microsoft Grid -->
+  <g transform="translate(0, 6)">
+    <rect x="0" y="0" width="13" height="13" fill="#F25022"/>
+    <rect x="15" y="0" width="13" height="13" fill="#7FBA00"/>
+    <rect x="0" y="15" width="13" height="13" fill="#00A4EF"/>
+    <rect x="15" y="15" width="13" height="13" fill="#FFB900"/>
+  </g>
+  <!-- Text -->
+  <text x="38" y="26" font-family="'Segoe UI', 'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="20" fill="#2f2f2f">Microsoft <tspan font-weight="700" fill="#0078D4">Azure</tspan></text>
+</svg>

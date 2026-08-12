@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40" fill="none">
+  <!-- Snowflake Emblem Icon -->
+  <g transform="translate(0, 6)" stroke="#29B5E8" stroke-width="3" stroke-linecap="round">
+    <line x1="14" y1="2" x2="14" y2="26"/>
+    <line x1="2" y1="14" x2="26" y2="14"/>
+    <line x1="5.5" y1="5.5" x2="22.5" y2="22.5"/>
+    <line x1="5.5" y1="22.5" x2="22.5" y2="5.5"/>
+  </g>
+  <!-- Text -->
+  <text x="36" y="27" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="23" fill="#29B5E8" letter-spacing="-0.5">snowflake</text>
+</svg>

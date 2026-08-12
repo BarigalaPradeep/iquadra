@@ -1,0 +1,13 @@
+/* LatestNews Component Styles */
+.news-card-img-wrapper {
+  overflow: hidden;
+  position: relative;
+}
+
+.news-card-img-wrapper img {
+  transition: transform 0.5s ease;
+}
+
+.news-card:hover .news-card-img-wrapper img {
+  transform: scale(1.06);
+}

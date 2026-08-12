@@ -1,0 +1,12 @@
+.feature-pill-bar {
+  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.4);
+}
+
+.feature-pill-item {
+  transition: all 0.25s ease;
+}
+
+.feature-pill-item:hover {
+  transform: translateY(-3px);
+  color: #4f46e5;
+}

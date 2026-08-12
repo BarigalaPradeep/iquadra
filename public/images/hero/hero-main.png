@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" rx="24" fill="#0B132B"/>
+  <rect x="2" y="2" width="796" height="596" rx="22" stroke="url(#border_grad)" stroke-width="2"/>
+  
+  <!-- Dashboard Grid UI Mockup -->
+  <rect x="40" y="40" width="720" height="50" rx="12" fill="#1C2541"/>
+  <circle cx="70" cy="65" r="6" fill="#FF5F56"/>
+  <circle cx="90" cy="65" r="6" fill="#FFBD2E"/>
+  <circle cx="110" cy="65" r="6" fill="#27C93F"/>
+  <rect x="140" y="55" width="200" height="20" rx="6" fill="#0B132B"/>
+  
+  <!-- Sidebar -->
+  <rect x="40" y="105" width="160" height="455" rx="12" fill="#1C2541"/>
+  <rect x="60" y="130" width="120" height="12" rx="4" fill="#3B82F6"/>
+  <rect x="60" y="160" width="100" height="10" rx="3" fill="#334155"/>
+  <rect x="60" y="185" width="110" height="10" rx="3" fill="#334155"/>
+  <rect x="60" y="210" width="90" height="10" rx="3" fill="#334155"/>
+  <rect x="60" y="235" width="105" height="10" rx="3" fill="#334155"/>
+
+  <!-- AI Analytics Main Card -->
+  <rect x="220" y="105" width="540" height="240" rx="16" fill="url(#card_grad)"/>
+  <path d="M250 280 C 320 220, 400 290, 480 200 C 560 160, 640 220, 720 150" stroke="#06B6D4" stroke-width="4" fill="none"/>
+  <path d="M250 280 C 320 220, 400 290, 480 200 C 560 160, 640 220, 720 150 L 720 310 L 250 310 Z" fill="url(#chart_grad)" opacity="0.3"/>
+  <circle cx="480" cy="200" r="8" fill="#06B6D4"/>
+  <circle cx="720" cy="150" r="8" fill="#EC4899"/>
+  <text x="250" y="145" font-family="'Plus Jakarta Sans', sans-serif" font-weight="700" font-size="18" fill="#FFFFFF">iQua Neural Engine Performance</text>
+  <text x="250" y="170" font-family="'Inter', sans-serif" font-size="12" fill="#94A3B8">Real-time Enterprise Data Stream &amp; Prediction Analytics</text>
+
+  <!-- Metric Widgets -->
+  <rect x="220" y="360" width="255" height="200" rx="16" fill="#1C2541"/>
+  <text x="245" y="395" font-family="'Inter', sans-serif" font-size="13" fill="#94A3B8">ACTIVE MODEL ACCURACY</text>
+  <text x="245" y="435" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="32" fill="#38BDF8">99.84%</text>
+  <rect x="245" y="455" width="200" height="8" rx="4" fill="#0F172A"/>
+  <rect x="245" y="455" width="170" height="8" rx="4" fill="#38BDF8"/>
+
+  <rect x="495" y="360" width="265" height="200" rx="16" fill="#1C2541"/>
+  <text x="520" y="395" font-family="'Inter', sans-serif" font-size="13" fill="#94A3B8">THROUGHPUT RATIO</text>
+  <text x="520" y="435" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="32" fill="#A855F7">4.2M req/s</text>
+  <rect x="520" y="455" width="215" height="8" rx="4" fill="#0F172A"/>
+  <rect x="520" y="455" width="190" height="8" rx="4" fill="#A855F7"/>
+
+  <defs>
+    <linearGradient id="border_grad" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#06B6D4"/>
+      <stop offset="0.5" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="card_grad" x1="220" y1="105" x2="760" y2="345" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E293B"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="chart_grad" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#06B6D4" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#06B6D4" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>

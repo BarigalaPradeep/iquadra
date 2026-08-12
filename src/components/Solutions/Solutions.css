@@ -1,0 +1,4 @@
+/* Solutions Section Custom Styling */
+.solutions-card {
+  transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}

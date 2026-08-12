@@ -1,0 +1,21 @@
+/* 3D Floating & Pulse Keyframes for AI Processor Chip */
+@keyframes float3DChip {
+  0%, 100% {
+    transform: translateY(0px) rotateX(2deg) rotateY(-2deg) scale(1);
+    filter: drop-shadow(0 20px 30px rgba(168, 85, 247, 0.5));
+  }
+  50% {
+    transform: translateY(-12px) rotateX(-2deg) rotateY(2deg) scale(1.02);
+    filter: drop-shadow(0 30px 45px rgba(0, 240, 255, 0.75));
+  }
+}
+
+.animate-3d-chip-float {
+  animation: float3DChip 4.5s ease-in-out infinite;
+  will-change: transform, filter;
+  transform-style: preserve-3d;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
